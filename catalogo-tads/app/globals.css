@@ -1,0 +1,91 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: system-ui, sans-serif;
+  background: #e8fae9;
+  color: #1c2434;
+  line-height: 1.6;
+}
+
+.cabecalho { background: #02761f; padding: 16px 24px; }
+.cabecalho a { color: #fff; font-weight: 700; text-decoration: none; }
+
+.area-cursos { display: flex; min-height: calc(100vh - 58px); }
+
+.barra {
+  width: 260px;
+  flex-shrink: 0;
+  background: #fff;
+  border-right: 1px solid #d8f4da;
+  padding: 16px;
+}
+.barra.recolhida { width: 84px; }
+.barra nav { display: flex; flex-direction: column; gap: 8px; }
+
+.botao-alternar {
+  width: 100%;
+  margin-bottom: 16px;
+  padding: 8px;
+  border: 1px solid #d8f4da;
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  color: inherit;
+  text-decoration: none;
+}
+.item:hover { background: #d8f4da; }
+.item.ativo { background: #02761f; color: #fff; }
+.sigla { width: 28px; flex-shrink: 0; text-align: center; font-weight: 700; }
+
+.conteudo { flex: 1; min-width: 0; padding: 32px; }
+
+.cartao {
+  max-width: 720px;
+  background: #fff;
+  border: 1px solid #d8f4da;
+  border-radius: 12px;
+  padding: 28px;
+}
+.cartao h2 { margin-top: 24px; font-size: 1.1rem; }
+.cartao ul { padding-left: 20px; }
+.rotulo { color: #02761f; font-weight: 700; }
+.carga { color: #d8f4da; }
+
+.inicio { text-align: center; padding: 64px 16px; }
+
+.botao {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  border-radius: 8px;
+  background: #02761f;
+  color: #fff;
+  text-decoration: none;
+}
+
+.so-leitor {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+@media (max-width: 700px) {
+  .area-cursos { flex-direction: column; }
+  .barra, .barra.recolhida {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #d8f4da;
+  }
+  .barra.recolhida nav { flex-direction: row; }
+  .conteudo { padding: 16px; }
+}
